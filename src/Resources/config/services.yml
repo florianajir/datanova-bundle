@@ -53,3 +53,9 @@ services:
     data_nova.command.download_dataset:
         class: Fmaj\LaposteDatanovaBundle\Command\DownloadDatasetCommand
         arguments: ['@data_nova.service.downloader']
+
+    Fmaj\LaposteDatanovaBundle\Controller\RecordsController:
+        class: Fmaj\LaposteDatanovaBundle\Controller\RecordsController
+        public: true
+        autowire: true
+        autoconfigure: true

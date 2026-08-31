@@ -1,7 +1,7 @@
 data_nova.api.records.search:
     path:     /records/search/{dataset}/{query}/{sort}/{rows}/{start}
     defaults:
-        _controller: LaposteDatanovaBundle:Records:search
+        _controller: Fmaj\LaposteDatanovaBundle\Controller\RecordsController::searchAction
         _format: json
         query: null
         sort: ''
@@ -11,7 +11,7 @@ data_nova.api.records.search:
 data_nova.api.records.download:
     path:     /records/download/{dataset}.{_format}/{query}
     defaults:
-        _controller: LaposteDatanovaBundle:Records:download
+        _controller: Fmaj\LaposteDatanovaBundle\Controller\RecordsController::downloadAction
         _format: json
         query: ''
     requirements:
